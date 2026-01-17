@@ -1,1 +1,1 @@
-# gemini_vieo_understanding
+# gemini_video_understanding
