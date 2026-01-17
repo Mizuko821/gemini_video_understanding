@@ -6,6 +6,9 @@
 # direnv
 .direnv/
 
+# direnv config (may contain secrets)
+.envrc
+
 # Environment / secrets
 .env
 .env.*
