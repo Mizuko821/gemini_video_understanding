@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm config set:*)",
+      "Bash(source ~/.bash_profile)",
+      "Bash(npm install:*)",
+      "Bash(~/.npm-global/bin/claude:*)",
+      "mcp__notion__notion-search",
+      "mcp__notion__notion-fetch",
+      "mcp__notion__notion-query-database-view",
+      "Bash(tree:*)",
+      "Bash(claude plugin --help:*)",
+      "Bash(claude plugin:*)",
+      "Bash(find ~/.claude/plugins/marketplaces/claude-plugins-official -name *.md -exec grep -l \"scope.*project\\\\|project.*scope\\\\|local.*plugin\\\\|plugin.*local\" {})",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(xargs:*)",
+      "mcp__notion__notion-create-pages"
+    ]
+  }
+}
