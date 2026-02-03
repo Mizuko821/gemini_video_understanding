@@ -14,7 +14,8 @@
       "Bash(find ~/.claude/plugins/marketplaces/claude-plugins-official -name *.md -exec grep -l \"scope.*project\\\\|project.*scope\\\\|local.*plugin\\\\|plugin.*local\" {})",
       "Bash(grep:*)",
       "Bash(find:*)",
-      "Bash(xargs:*)"
+      "Bash(xargs:*)",
+      "mcp__notion__notion-create-pages"
     ]
   }
 }
